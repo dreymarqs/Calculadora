@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.calculadora.app-debug-23:/layout_activity_main.xml.flat",
+        "source": "com.example.calculadora.app-main-25:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\SNG-DSK015\\.gradle\\daemon\\9.3.0\\com.example.calculadora.app-debug-23:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\SNG-DSK015\\.gradle\\daemon\\9.3.0\\com.example.calculadora.app-main-25:\\layout\\activity_main.xml"
+    }
+]

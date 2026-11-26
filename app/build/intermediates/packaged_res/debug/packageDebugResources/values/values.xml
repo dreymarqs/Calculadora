@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF9800</color>
+    <color name="background">#F4F6FA</color>
+    <color name="primary">#315CBA</color>
+    <color name="primary_dark">#21458F</color>
+    <color name="text">#1C2430</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Calculadora em Tempo Real</string>
+    <style name="Theme.Calculadora" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">#6750A4</item>
+    </style>
+</resources>

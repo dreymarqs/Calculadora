@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color background
+color primary
+color primary_dark
+color text
+color white
+id btnAdd
+id btnDivide
+id btnMultiply
+id btnSave
+id btnSubtract
+id etOperand1
+id etOperand2
+id memoryContainer
+id tvEmptyMemory
+id tvResult
+layout activity_main
+string app_name
+style Theme.Calculadora
